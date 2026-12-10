@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="TwinTap for Windows: a clean, fast auto clicker">
+  <defs>
+    <radialGradient id="glowA" cx="0.18" cy="0.2" r="0.75">
+      <stop offset="0" stop-color="#5865f2" stop-opacity="0.35"/><stop offset="1" stop-color="#5865f2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.92" cy="0.95" r="0.55">
+      <stop offset="0" stop-color="#a5b4fc" stop-opacity="0.16"/><stop offset="1" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c86ff"/><stop offset="0.65" stop-color="#b4bcff"/><stop offset="1" stop-color="#e8ebff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="#050608"/>
+  <rect width="1280" height="320" rx="24" fill="url(#glowA)"/>
+  <rect width="1280" height="320" rx="24" fill="url(#glowB)"/>
+  
+  <g fill="none" stroke="#a5b4fc" stroke-width="2">
+    <circle cx="1010" cy="160" r="34" stroke-opacity="0.30"/><circle cx="1010" cy="160" r="70" stroke-opacity="0.20"/>
+    <circle cx="1010" cy="160" r="108" stroke-opacity="0.13"/><circle cx="1010" cy="160" r="148" stroke-opacity="0.07"/>
+  </g>
+  <g transform="translate(1004 152) scale(2.3)" fill="#c7d0ff" fill-opacity="0.22" stroke="#e3e8ff" stroke-opacity="0.35" stroke-width="0.8" stroke-linejoin="round">
+    <path d="M0 0 L0 28 L7 21 L12 32 L16 30 L11 19 L21 19 Z"/>
+  </g>
+  <g fill="#c7d0ff" fill-opacity="0.30">
+    <circle cx="820" cy="80" r="3"/><circle cx="1200" cy="250" r="3"/><circle cx="1215" cy="70" r="2.5"/><circle cx="845" cy="250" r="2.5"/>
+  </g>
+  <svg x="72" y="82" width="156" height="156" viewBox="0 0 100 100">
+  <g transform="scale(1.5625)">
+    <rect width="64" height="64" rx="15" fill="#5865F2"/>
+    <polygon points="0,0 0,32 8,24 14,36 19.5,33.8 13.6,22.4 25,21.6" fill="#AEB5FA" stroke="#1E2160" stroke-width="3.8" stroke-linejoin="round" paint-order="stroke" transform="translate(14 9) scale(.95)"/>
+    <polygon points="0,0 0,32 8,24 14,36 19.5,33.8 13.6,22.4 25,21.6" fill="#fff" stroke="#1E2160" stroke-width="3.8" stroke-linejoin="round" paint-order="stroke" transform="translate(26 19) scale(.95)"/>
+  </g></svg>
+  <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="266" y="152" fill="#f3f5fb" font-size="74" font-weight="800" letter-spacing="-2">TwinTap</text>
+    <rect x="564" y="104" width="124" height="34" rx="17" fill="none" stroke="#3a4258" stroke-width="2"/>
+    <text x="626" y="127" fill="#9aa3b8" font-size="17" font-weight="600" text-anchor="middle">for Windows</text>
+    <text x="268" y="206" fill="url(#accent)" font-size="34" font-weight="700" letter-spacing="-0.5">A clean, fast auto clicker for Windows.</text>
+    <text x="268" y="246" fill="#9aa3b8" font-size="19">Any speed · any button · fixed spot · global hotkey · 60 KB, no installer</text>
+  </g>
+</svg>
