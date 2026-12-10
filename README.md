@@ -5,7 +5,7 @@
 <p align="center">A clean, fast auto clicker for Windows.<br>
 <a href="https://github.com/JakeCoolnia/TwinTap/releases/latest"><b>Download for Windows</b></a> · <a href="https://jclabs.pages.dev/twintap">Website</a> · <a href="https://github.com/JakeCoolnia/TwinTap-source">Source code</a></p>
 
-TwinTap is a free auto clicker for Windows. Set how fast it clicks, which mouse button it uses and where on the screen it clicks, then start and stop it from anywhere with a hotkey. It's a single 50 KB program with nothing to install.
+TwinTap is a free auto clicker for Windows. Set how fast it clicks, which mouse button it uses and where on the screen it clicks, then start and stop it from anywhere with a hotkey. It's a single 60 KB program with nothing to install.
 
 ![TwinTap](screenshots/main.png)
 
