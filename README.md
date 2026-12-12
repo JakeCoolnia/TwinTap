@@ -45,7 +45,7 @@
 |:---:|:---:|:---:|
 | ⏱️ **Any speed**<br><sub>From one click every 99 hours to one every millisecond</sub> | 🖱️ **Any button**<br><sub>Left, right or middle, single or double clicks</sub> | 🎯 **Click anywhere**<br><sub>Where the mouse is, or at a fixed spot you pick</sub> |
 | ⌨️ **Hotkey from anywhere**<br><sub>Start and stop from any program. F6, or any key you like</sub> | 🔁 **Until stopped or a set count**<br><sub>Click forever, or exactly as many times as you choose</sub> | 🪶 **Tiny and portable**<br><sub>One 60 KB program. No installer, runs from anywhere</sub> |
-| 🔄 **Updates itself**<br><sub>Downloads are checked against their checksum first</sub> | 📏 **Steady timing**<br><sub>Clicks stay on schedule over long runs, even minimised</sub> | ♿ **Keyboard and screen readers**<br><sub>Every control works from the keyboard and has a name</sub> |
+| 🔄 **Updates itself**<br><sub>Installs quietly when you close it, checked against its checksum first</sub> | 📏 **Steady timing**<br><sub>Clicks stay on schedule over long runs, even minimised</sub> | ♿ **Keyboard and screen readers**<br><sub>Every control works from the keyboard and has a name</sub> |
 
 Plus optional random timing so clicks aren't perfectly even, a live click count, and a dark, rounded design that stays sharp on high-DPI screens.
 
@@ -162,7 +162,7 @@ flowchart LR
 
 | Service | Why | When |
 |---|---|---|
-| GitHub | Checking for and downloading updates | When TwinTap starts, and when you click the version number |
+| GitHub | Checking for and downloading updates | When TwinTap starts, every 4 hours while it's open, and when you click the version number |
 
 That's all. Every request gives up after 20 seconds, so a stuck connection can't hang it.
 
@@ -172,12 +172,16 @@ Nothing. TwinTap never writes settings or other files, so it starts with the def
 
 ### 🔄 How updates work
 
-1. When it starts, TwinTap asks GitHub for the latest release. If it's newer, an **Update to vX.Y.Z** button appears in the title bar.
-2. Click it, and TwinTap downloads the new `TwinTap.exe` next to itself.
-3. The download must be a Windows program and match the release's **`TwinTap.exe.sha256`** checksum, or it's deleted. A release without a checksum is never offered.
-4. The new version takes the old one's place and restarts. Nothing else changes.
+Updates install themselves, with nothing to click.
 
-If TwinTap's folder isn't writable (such as Program Files), it says so and asks you to move it.
+1. When it starts, and every 4 hours while it's open, TwinTap asks GitHub for the latest release.
+2. If it's newer, TwinTap quietly downloads the new `TwinTap.exe` next to itself. Clicking carries on as normal.
+3. The download must be a Windows program and match the release's **`TwinTap.exe.sha256`** checksum, or it's deleted. A release without a checksum is never used.
+4. When you close TwinTap, the download is checked again and takes the old version's place, so the next time you open it, it's up to date. It never restarts by itself.
+
+Want the new version straight away? Click **Restart to update** in the title bar once it appears.
+
+If an update can't be installed (for example, TwinTap's folder isn't writable, such as Program Files), there's no pop-up: an **Update to vX.Y.Z** button appears, and clicking it explains what to do. Copies on 1.0.1 or older still ask once, the old way, to get 1.0.2.
 
 ### 🔍 Check it yourself
 
