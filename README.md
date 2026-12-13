@@ -41,11 +41,23 @@
 
 ## ✨ Highlights
 
-| | | |
-|:---:|:---:|:---:|
-| ⏱️ **Any speed**<br><sub>From one click every 99 hours to one every millisecond</sub> | 🖱️ **Any button**<br><sub>Left, right or middle, single or double clicks</sub> | 🎯 **Click anywhere**<br><sub>Where the mouse is, or at a fixed spot you pick</sub> |
-| ⌨️ **Hotkey from anywhere**<br><sub>Start and stop from any program. F6, or any key you like</sub> | 🔁 **Until stopped or a set count**<br><sub>Click forever, or exactly as many times as you choose</sub> | 🪶 **Tiny and portable**<br><sub>One 60 KB program. No installer, runs from anywhere</sub> |
-| 🔄 **Updates itself**<br><sub>Installs quietly when you close it, checked against its checksum first</sub> | 📏 **Steady timing**<br><sub>Clicks stay on schedule over long runs, even minimised</sub> | ♿ **Keyboard and screen readers**<br><sub>Every control works from the keyboard and has a name</sub> |
+<table>
+  <tr>
+    <td align="center" width="33%">⏱️ <b>Any speed</b><br><sub>From one click every 99 hours to one every millisecond</sub></td>
+    <td align="center" width="33%">🖱️ <b>Any button</b><br><sub>Left, right or middle, single or double clicks</sub></td>
+    <td align="center" width="33%">🎯 <b>Click anywhere</b><br><sub>Where the mouse is, or at a fixed spot you pick</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">⌨️ <b>Hotkey from anywhere</b><br><sub>Start and stop from any program. F6, or any key you like</sub></td>
+    <td align="center" width="33%">🔁 <b>Until stopped or a set count</b><br><sub>Click forever, or exactly as many times as you choose</sub></td>
+    <td align="center" width="33%">🪶 <b>Tiny and portable</b><br><sub>One 60 KB program. No installer, runs from anywhere</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">🔄 <b>Updates itself</b><br><sub>Installs quietly when you close it, checked against its checksum first</sub></td>
+    <td align="center" width="33%">📏 <b>Steady timing</b><br><sub>Clicks stay on schedule over long runs, even minimised</sub></td>
+    <td align="center" width="33%">♿ <b>Keyboard and screen readers</b><br><sub>Every control works from the keyboard and has a name</sub></td>
+  </tr>
+</table>
 
 Plus optional random timing so clicks aren't perfectly even, a live click count, and a dark, rounded design that stays sharp on high-DPI screens.
 
@@ -189,7 +201,7 @@ If an update can't be installed (for example, TwinTap's folder isn't writable, s
 - Download TwinTap only from the [releases page](https://github.com/JakeCoolnia/TwinTap/releases/latest). Each release has a `TwinTap.exe.sha256` file with its fingerprint, which is also shown next to each file. To check your download, run this in PowerShell in the folder you downloaded to and check that the two match:
 
   ```powershell
-  Get-FileHash .\TwinTap.exe -Algorithm SHA256
+  Get-FileHash TwinTap.exe
   ```
 
   Upper or lower case doesn't matter. If they don't match, don't run the file.
