@@ -43,19 +43,23 @@
 
 <table>
   <tr>
-    <td align="center" width="33%">⏱️ <b>Any speed</b><br><sub>From one click every 99 hours to one every millisecond</sub></td>
-    <td align="center" width="33%">🖱️ <b>Any button</b><br><sub>Left, right or middle, single or double clicks</sub></td>
-    <td align="center" width="33%">🎯 <b>Click anywhere</b><br><sub>Where the mouse is, or at a fixed spot you pick</sub></td>
+    <td align="center" width="50%">⏱️ <b>Any speed</b><br><sub>From one click every 99 hours to one every millisecond</sub></td>
+    <td align="center" width="50%">🖱️ <b>Any button</b><br><sub>Left, right or middle, single or double clicks</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%">⌨️ <b>Hotkey from anywhere</b><br><sub>Start and stop from any program. F6, or any key you like</sub></td>
-    <td align="center" width="33%">🔁 <b>Until stopped or a set count</b><br><sub>Click forever, or exactly as many times as you choose</sub></td>
-    <td align="center" width="33%">🪶 <b>Tiny and portable</b><br><sub>One 60 KB program. No installer, runs from anywhere</sub></td>
+    <td align="center" width="50%">🎯 <b>Click anywhere</b><br><sub>Where the mouse is, or at a fixed spot you pick</sub></td>
+    <td align="center" width="50%">⌨️ <b>Hotkey from anywhere</b><br><sub>Start and stop from any program. F6, or any key you like</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%">🔄 <b>Updates itself</b><br><sub>Installs quietly when you close it, checked against its checksum first</sub></td>
-    <td align="center" width="33%">📏 <b>Steady timing</b><br><sub>Clicks stay on schedule over long runs, even minimised</sub></td>
-    <td align="center" width="33%">♿ <b>Keyboard and screen readers</b><br><sub>Every control works from the keyboard and has a name</sub></td>
+    <td align="center" width="50%">🔁 <b>Until stopped or a set count</b><br><sub>Click forever, or exactly as many times as you choose</sub></td>
+    <td align="center" width="50%">🪶 <b>Tiny and portable</b><br><sub>One 60 KB program. No installer, runs from anywhere</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">🔄 <b>Updates itself</b><br><sub>Installs quietly when you close it, checked against its checksum first</sub></td>
+    <td align="center" width="50%">📏 <b>Steady timing</b><br><sub>Clicks stay on schedule over long runs, even minimised</sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">♿ <b>Keyboard and screen readers</b><br><sub>Every control works from the keyboard and has a name</sub></td>
   </tr>
 </table>
 
