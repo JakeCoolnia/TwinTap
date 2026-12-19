@@ -24,7 +24,7 @@
 </p>
 
 > [!NOTE]
-> TwinTap is a single program of about 60 KB. There's no installer, and it never writes files to your PC.
+> TwinTap is a single program of about 70 KB. There's no installer, and it never writes files to your PC.
 
 ---
 
@@ -43,27 +43,31 @@
 
 <table>
   <tr>
-    <td align="center" width="50%">⏱️ <b>Any speed</b><br><sub>From one click every 99 hours to one every millisecond</sub></td>
-    <td align="center" width="50%">🖱️ <b>Any button</b><br><sub>Left, right or middle, single or double clicks</sub></td>
+    <td align="center" width="50%">⏱️ <b>Any speed</b><br><sub>One click every 99 hours up to 1,000 a second. Set a gap, or clicks per second</sub></td>
+    <td align="center" width="50%">🖱️ <b>Any button</b><br><sub>Left, right or middle, single or double, tapped or held down</sub></td>
   </tr>
   <tr>
     <td align="center" width="50%">🎯 <b>Click anywhere</b><br><sub>Where the mouse is, or at a fixed spot you pick</sub></td>
     <td align="center" width="50%">⌨️ <b>Hotkey from anywhere</b><br><sub>Start and stop from any program. F6, or any key you like</sub></td>
   </tr>
   <tr>
-    <td align="center" width="50%">🔁 <b>Until stopped or a set count</b><br><sub>Click forever, or exactly as many times as you choose</sub></td>
-    <td align="center" width="50%">🪶 <b>Tiny and portable</b><br><sub>One 60 KB program. No installer, runs from anywhere</sub></td>
+    <td align="center" width="50%">🔁 <b>Until stopped, a count or a time</b><br><sub>Click forever, a set number of times, or for a set time</sub></td>
+    <td align="center" width="50%">🪶 <b>Tiny and portable</b><br><sub>One 70 KB program. No installer, runs from anywhere</sub></td>
   </tr>
   <tr>
     <td align="center" width="50%">🔄 <b>Updates itself</b><br><sub>Installs quietly when you close it, checked against its checksum first</sub></td>
     <td align="center" width="50%">📏 <b>Steady timing</b><br><sub>Clicks stay on schedule over long runs, even minimised</sub></td>
   </tr>
   <tr>
+    <td align="center" width="50%">🛑 <b>Emergency stop</b><br><sub>Push the mouse into any corner of the screen to stop, even at a fixed spot</sub></td>
+    <td align="center" width="50%">⏳ <b>Start delay</b><br><sub>A countdown before the first click, to get into position</sub></td>
+  </tr>
+  <tr>
     <td align="center" colspan="2">♿ <b>Keyboard and screen readers</b><br><sub>Every control works from the keyboard and has a name</sub></td>
   </tr>
 </table>
 
-Plus optional random timing so clicks aren't perfectly even, a live click count, and a dark, rounded design that stays sharp on high-DPI screens.
+Plus optional random timing so clicks aren't perfectly even, a live click count, and a dark, rounded design that stays sharp at any display scale, from 100% to 200%.
 
 <p align="right"><sub><a href="#-contents">↑ Back to contents</a></sub></p>
 
@@ -91,30 +95,33 @@ Everything is on one screen, top to bottom. Click a part below to see what it do
 ### 🖱️ Setting it up
 
 <details>
-<summary><b>⏱️ Click interval</b>: how often it clicks</summary>
+<summary><b>⏱️ Click speed</b>: how often it clicks</summary>
 
 <br>
 
-- Type the time between clicks in **hours**, **minutes**, **seconds** and **milliseconds**, from 1 ms up to 99 hours.
+- **Interval:** type the time between clicks in **hours**, **minutes**, **seconds** and **milliseconds**, from 1 ms up to 99 hours.
+- **Per second:** or switch to **Per second** and type how many clicks a second you want, from 1 to 1,000. Uneven rates like 3 a second keep exact time.
 - **Random ± ms** varies each gap by up to that many milliseconds, so the clicks aren't perfectly even.
 </details>
 
 <details>
-<summary><b>🖱️ Click options</b>: which button, single or double</summary>
+<summary><b>🖱️ Click options</b>: which button, single or double, and how long to hold it</summary>
 
 <br>
 
 - **Mouse button:** Left, Right or Middle.
 - **Click type:** Single or Double. Both presses of a double click are sent together, so they can't be split up.
+- **Hold (ms):** keeps the button pressed for that long on every click. Leave it at 0 for normal clicks. Some games ignore clicks that are too quick, and holding fixes that. The button is always let go, even if you stop mid-hold.
 </details>
 
 <details>
-<summary><b>🔁 Repeat</b>: until you stop it, or a set number of clicks</summary>
+<summary><b>🔁 Repeat</b>: until you stop it, a set number of clicks, or a set time</summary>
 
 <br>
 
 - **Until stopped** keeps clicking until you press **Stop** or the hotkey.
-- **Fixed count** clicks exactly as many times as you choose, then stops by itself.
+- **Count** clicks exactly as many times as you choose, then stops by itself.
+- **Time** clicks for as many minutes and seconds as you choose, then stops by itself.
 - The status at the bottom shows a live count of the clicks so far.
 </details>
 
@@ -126,7 +133,16 @@ Everything is on one screen, top to bottom. Click a part below to see what it do
 - **Cursor** clicks wherever the mouse is.
 - **Fixed spot** moves the mouse to the same place for every click. Press **Pick** and click anywhere on the screen to set it, or type the **X** and **Y**.
 
-<img src="screenshots/configured.png" alt="TwinTap set to double right-clicks, 500 times, at a fixed spot" width="100%">
+<img src="screenshots/configured.png" alt="TwinTap set to 20 double right-clicks a second for 5 minutes at a fixed spot, after a 3-second countdown" width="100%">
+</details>
+
+<details>
+<summary><b>⏳ Start delay and 🛑 emergency stop</b>: time to get ready, and a way out</summary>
+
+<br>
+
+- **Start delay (sec):** waits that many seconds before the first click, with a countdown in the status, so you can move to the right window. Stopping during the countdown cancels it.
+- **Emergency stop:** push the mouse hard into any corner of the screen and clicking stops, with **Corner stop** in the status. It works in **Fixed spot** mode too, where TwinTap keeps moving the mouse back: it follows where your mouse is heading, not where the cursor is. Only the outer corners of your screens count, not where two monitors meet.
 </details>
 
 <details>
@@ -153,7 +169,8 @@ Everything is on one screen, top to bottom. Click a part below to see what it do
 - While clicking, TwinTap asks Windows 11 not to slow it down, so fast clicking keeps its pace while minimised.
 - If a click is late, the next one isn't rushed to catch up.
 - Pressing the hotkey very quickly can never start two sets of clicks at once.
-- TwinTap is DPI-aware, so a fixed spot is in real screen pixels.
+- TwinTap is DPI-aware: the whole window, text included, scales with your display setting, and a fixed spot is in real screen pixels.
+- TwinTap tags its own clicks, so the emergency stop can tell them apart from your mouse.
 </details>
 
 <p align="right"><sub><a href="#-contents">↑ Back to contents</a></sub></p>
@@ -190,7 +207,7 @@ Nothing. TwinTap never writes settings or other files, so it starts with the def
 
 Updates install themselves, with nothing to click.
 
-1. When it starts, and every 4 hours while it's open, TwinTap asks GitHub for the latest release.
+1. A few seconds after it starts, and every 4 hours while it's open, TwinTap asks GitHub for the latest release. If nothing has changed since the last check, GitHub just says so, which takes a few bytes.
 2. If it's newer, TwinTap quietly downloads the new `TwinTap.exe` next to itself. Clicking carries on as normal.
 3. The download must be a Windows program and match the release's **`TwinTap.exe.sha256`** checksum, or it's deleted. A release without a checksum is never used.
 4. When you close TwinTap, the download is checked again and takes the old version's place, so the next time you open it, it's up to date. It never restarts by itself.
@@ -220,6 +237,12 @@ If an update can't be installed (for example, TwinTap's folder isn't writable, s
 <summary><b>Why does Windows warn me about it?</b></summary>
 
 TwinTap isn't code-signed yet, so Windows treats it as coming from an unknown publisher. Click **More info → Run anyway**. You can [check the file's fingerprint](#-check-it-yourself) first.
+</details>
+
+<details>
+<summary><b>How do I stop it if the hotkey doesn't work?</b></summary>
+
+Push the mouse into any corner of the screen. That stops clicking straight away, even in a full-screen game that swallows the hotkey, and even in **Fixed spot** mode.
 </details>
 
 <details>
